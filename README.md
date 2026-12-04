@@ -5,7 +5,6 @@
 **GFD Roadmap** is an interactive learning platform designed to help students and aspiring developers organize their preparation journey across **GATE, Full Stack Development, and Data Structures & Algorithms (DSA)**.
 
 🌐 **Live Demo:** https://gfdroadmap.vercel.app
-
 ---
 
 ## ✨ Features
